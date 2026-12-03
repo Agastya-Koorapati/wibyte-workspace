@@ -27,19 +27,49 @@ elif mode=='quiz' or mode == 'Quiz':
     score = 0
 
     #first question
-    Question_num = 1
+    Question_num = 0
     score = 0
+    rhs = ''
+    questions_wrong = 0
     if difficulty == 'easy' or difficulty == 'Easy':
-        num1 = random.randint(1,10)
-        num2 = random.randint(1,10)
-        op1 = random.randint(0,2)
-        if op
+        while True:
+            Question_num = Question_num + 1
+            num1 = random.randint(1,10)
+            num2 = random.randint(1,10)
+            op1 = random.randint(0,2)
+            if op1 == 0:
+                rhs = num1-num2
+            elif op1 == 1:
+                rhs = num1+num2
+            elif op1 == 2:
+                rhs = num1 * num2
+            print('Question', Question_num, ':')
+            print(num1, '__', num2, '=', rhs)
+            ans1 = input("What is the missing operator?")
+            if ans1 == op_list[op1]:
+                score = score+1
+                print("That is correct! Your score is now,", score)
+                print("You have gotten", questions_wrong, "question(s) wrong.")
+            elif ans1 != op_list[op1]:
+                score = score - 1
+                questions_wrong = questions_wrong + 1
+                print("That is incorrect. Your score is now,", score)
+                print("You hav gotten", questions_wrong, "question(s) wrong.")
+
+            next_question=input("Press anything to continue, or 'quit' to quit.\n>>")
+            if next_question == 'quit' or next_question == 'Quit':
+                print("Thanks for playing!")
+                os._exit(0)
+            else:
+                continue
+        
     elif difficulty == 'medium' or difficulty == 'Medium':
-        num1= random.randint(1,20)
-        num2 = random.randint(1,20)
-        num3 = random.randint (1,20)
-        op1 = random.randint(0,2)
-        op2 = random.randint(0,2)
+        while True:
+            Question_num = Question_num + 1
+            num1 = random.randint(1,20)
+            num2 = 
+
+
     elif difficulty == 'hard' or difficulty == 'Hard':
         num1 = random.randint(1,100)
         num2 = random.randint(1,100)
