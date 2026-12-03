@@ -243,14 +243,5 @@ os._exit(0)
 
 # I don't think i'll actually have time for all of this
 
-
-
-
-#testing
-
-
-
-
-### EDIT:
-### There's some problem with the third clue. The questions are impossible. 
+r8u7 tikuimpossible. 
 # Note to self: Fix this later.
