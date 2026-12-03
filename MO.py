@@ -10,10 +10,49 @@ init(autoreset=True)
 
 
 
-#quiz mode here:
 
-#mode = input("would you like to play quiz mode or story mode? (answer: story/quiz)")
-#if quiz?=='story' or quiz? == 'Story' :
+mode = input("would you like to play quiz mode or story mode? (answer: story/quiz)")
+if mode=='story' or mode == 'Story' :
+    print("Story mode:")
+elif mode=='quiz' or mode == 'Quiz':
+    print("Quiz mode:")
+
+
+                      #       QUIZ MODE BEGIN
+
+    difficulty = input('Select a difficulty: easy, medium, or hard')  
+    # easy: 2 numbers (1-10), 1 operator.   medium: 3 numbers (1-20), 2 operators.   hard: 3 numbers (1-100), 2 operators. 
+
+    op_list = ['-', '+', '*']
+    score = 0
+
+    #first question
+    Question_num = 1
+    score = 0
+    if difficulty == 'easy' or difficulty == 'Easy':
+        num1 = random.randint(1,10)
+        num2 = random.randint(1,10)
+        op1 = random.randint(0,2)
+        if op
+    elif difficulty == 'medium' or difficulty == 'Medium':
+        num1= random.randint(1,20)
+        num2 = random.randint(1,20)
+        num3 = random.randint (1,20)
+        op1 = random.randint(0,2)
+        op2 = random.randint(0,2)
+    elif difficulty == 'hard' or difficulty == 'Hard':
+        num1 = random.randint(1,100)
+        num2 = random.randint(1,100)
+        num3 = random.randint(1,100)
+        op1 = random.randint(0,2)
+        op2 = random.randint(0,2)
+
+
+
+
+##
+##
+#                        STORY MODE BEGIN
 
 #Ask for numbers
 num_1=int(input(Back.YELLOW+"Please enter a number."))
