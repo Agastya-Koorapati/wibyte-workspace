@@ -8,6 +8,13 @@ from colorama import Back, Fore, init, Style
 #color resets after each print statement
 init(autoreset=True) 
 
+
+
+#quiz mode here:
+
+#mode = input("would you like to play quiz mode or story mode? (answer: story/quiz)")
+#if quiz?=='story' or quiz? == 'Story' :
+
 #Ask for numbers
 num_1=int(input(Back.YELLOW+"Please enter a number."))
 num_2=int(input(Back.YELLOW+"Please enter another number."))
@@ -97,10 +104,12 @@ elif op == 2:
 
 print('Clue number one:')
 print(num_1, '__', num_2, '=', rhs)
-ans1 = input("What is the missing operator?")
+ans1 = input("What is the missing operator? (You can always type 'skip' to skip the question)")
 
 if ans1 == op_list[op]:
     print("You're right!")
+elif ans1 == 'skip' or ans1== 'Skip':
+    print("Question skipped. The answer was", op_list[op])
 elif ans1 != op_list[op]:
     print("NOO!")
     print("Why would you think it's", ans1,"??")
@@ -108,9 +117,6 @@ elif ans1 != op_list[op]:
     print("You just made us lose 57 TRILLION DOLLARS!!!")
     print("You're FIRED!!")
     os._exit(0)
-
-#saves the first character in the password.
-first_character=op_list[op]
 
 
 rhs=''
@@ -143,6 +149,8 @@ print()
 
 if ans2_first == op_list[op2]:
     print("You're right!")
+elif ans2_first == 'skip' or ans2_first == 'Skip':
+    print("Question skipped. The answer was", op_list[op2])
 elif ans2_first != op_list[op2]:
     print("NOO!")
     print("Why would you think it's", ans2_first,"???")
@@ -155,6 +163,8 @@ ans2_second = input("What is the second missing operator?")
 
 if ans2_second == op_list[op3]:
     print("You're right!")
+elif ans2_second == 'skip' or ans2_second == 'Skip':
+    print("Question skipped. The answer was", op_list[op3])
 elif ans2_second != op_list[op3]:
     print("NOO!")
     print("Why would you think it's", ans2_second)
@@ -175,7 +185,8 @@ print()
 print("And now the third and final clue:")
 
 #the numbers for the third clue are randomly generated from 1-100 instead of using the numbers that the user gave.
-#I might try to figure out how to add division to this one if i have time.
+
+# reminder; op list is ['-','+','*']
 
 rhs=''
 op4=random.randint(0,2)
@@ -197,10 +208,12 @@ if op5==0:
 elif op5==1:
     rhs=op4_ans+num_3_3
 
-print(num_1_3, '__', num_2_3, '__', num_2_3, '=', rhs)
+print(num_1_3, '__', num_2_3, '__', num_3_3, '=', rhs)
 ans3_first = input("What is the first missing operator?")
 if ans3_first == op_list[op4]:
     print("You're right!")
+elif ans3_first == 'skip' or ans3_first == 'Skip':
+    print("Question skipped. The answer was", op_list[op4])
 elif ans3_first != op_list[op4]:
     print("NOO!")
     print("Why would you think it's", ans3_first, "???")
@@ -212,6 +225,8 @@ elif ans3_first != op_list[op4]:
 ans3_second = input("What is the second missing operator?")
 if ans3_second == op_list[op5]:
     print("You're right!")
+elif ans3_second == 'skip' or ans3_second == 'Skip':
+    print("Question skipped. the answer was", op_list[op5])
 elif ans3_second != op_list[op5]:
     print("NOO!")
     print("Why would you think it's", ans3_second, "???")
@@ -234,14 +249,3 @@ print("You have recovered 57 TRILLION DOLLARS!!")
 print("As a reward, you can keep all the money!!")
 print("Congratulations!! You are now richer than Melon Eusk!!!")
 os._exit(0)
-
-
-# Things to do later if there's time:
-#.    - Add division in a 4th question
-#     - Add parenthesis 
-#.    - Add longer questions?
-
-# I don't think i'll actually have time for all of this
-
-r8u7 tikuimpossible. 
-# Note to self: Fix this later.
