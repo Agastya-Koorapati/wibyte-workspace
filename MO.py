@@ -8,6 +8,15 @@ from colorama import Back, Fore, init, Style
 #color resets after each print statement
 init(autoreset=True) 
 
+print("Sorry if there are any mistakes, especially in quiz mode, because I basically made it when i was bored in school.")
+time.sleep(.2)
+print("I don't think there are any mistakes in story mode, because that's where i spent the most time.")
+time.sleep(.2)
+print("anyway, enjoy!")
+print("           - Agastya Koorapati")
+time.sleep(.2)
+input(">>> (press enter)")
+print('\033[H\033[J')
 
 
 
@@ -55,6 +64,7 @@ elif mode=='quiz' or mode == 'Quiz':
                 questions_wrong = questions_wrong + 1
                 print("That is incorrect. Your score is now,", score)
                 print("You hav gotten", questions_wrong, "question(s) wrong.")
+                print("The answer was", op_list[op1])
 
             next_question=input("Press anything to continue, or 'quit' to quit.\n>>")
             if next_question == 'quit' or next_question == 'Quit':
@@ -67,15 +77,107 @@ elif mode=='quiz' or mode == 'Quiz':
         while True:
             Question_num = Question_num + 1
             num1 = random.randint(1,20)
-            num2 = 
-
+            num2 = random.randint(1,20)
+            num3 = random.randint(1,20)
+            op1 = random.randint(0,2)
+            op2 = random.randint(0,1)
+            op1_ans = ''
+            rhs = ''
+            if op1 == 0:
+                op1_ans = num1 - num2
+            elif op1 ==1: 
+                op1_ans = num1 + num2
+            elif op1 == 2:
+                op1_ans = num1 * num2
+            if op2 == 0:
+                rhs = op1_ans - num2
+            elif op2 == 1:
+                rhs = op1_ans + num2 
+            
+            print("Question", Question_num, ':')
+            print(num1, '___', num2, '___', num3, '=', rhs)
+            ans1 = input("What is the operator that belongs in the first blank?")
+            if ans1 == op_list[op1]:
+                score = score+1
+                print("That is correct! Your score is now,", score)
+                print("You have gotten", questions_wrong, "question(s) wrong.")
+            elif ans1 != op_list[op1]:
+                score = score -1 
+                questions_wrong = questions_wrong +1
+                print("That is incorrect. You score is now,", score)
+                print("You ahve gotten", questions_wrong, "question(s) wrong.")
+                print("The answer was", op_list[op1])
+            ans2 = input("What is the operator that belongs in the second blank?")
+            if ans2 == op_list[op2]:
+                score = score +1
+                print("That is correct! Your score is now,", score)
+                print("You have gotten", questions_wrong, "question(s) wrong.")
+            elif ans1 != op_list[op1]:
+                score - score -1 
+                questions_wrong = questions_wrong +1
+                print("That is incorrect. Your score is now,", score)
+                print("You have gotten", questions_wrong, "Question(s) wrong.")
+                print("The answer was", op_list[op2])
+            
+            next_question = input("Press anything to go to the next question, or press 'quit' to quit")
+            if next_question == 'quit' or next_question == 'Quit':
+                print("Thanks for playing!")
+                os._exit(0)
+            else:
+                continue
 
     elif difficulty == 'hard' or difficulty == 'Hard':
-        num1 = random.randint(1,100)
-        num2 = random.randint(1,100)
-        num3 = random.randint(1,100)
-        op1 = random.randint(0,2)
-        op2 = random.randint(0,2)
+        while True:
+            Question_num = Question_num + 1
+            num1 = random.randint(1,100)
+            num2 = random.randint(1,100)
+            num3 = random.randint(1,100)
+            op1 = random.randint(0,2)
+            op2 = random.randint(0,1)
+            op1_ans = ''
+            rhs = ''
+            if op1 == 0:
+                op1_ans = num1 - num2
+            elif op1 ==1: 
+                op1_ans = num1 + num2
+            elif op1 == 2:
+                op1_ans = num1 * num2
+            if op2 == 0:
+                rhs = op1_ans - num2
+            elif op2 == 1:
+                rhs = op1_ans + num2 
+            
+            print("Question", Question_num, ':')
+            print(num1, '___', num2, '___', num3, '=', rhs)
+            ans1 = input("What is the operator that belongs in the first blank?")
+            if ans1 == op_list[op1]:
+                score = score+1
+                print("That is correct! Your score is now,", score)
+                print("You have gotten", questions_wrong, "question(s) wrong.")
+            elif ans1 != op_list[op1]:
+                score = score -1 
+                questions_wrong = questions_wrong +1
+                print("That is incorrect. You score is now,", score)
+                print("You ahve gotten", questions_wrong, "question(s) wrong.")
+                print("The answer was", op_list[op1])
+            ans2 = input("What is the operator that belongs in the second blank?")
+            if ans2 == op_list[op2]:
+                score = score +1
+                print("That is correct! Your score is now,", score)
+                print("You have gotten", questions_wrong, "question(s) wrong.")
+            elif ans1 != op_list[op1]:
+                score - score -1 
+                questions_wrong = questions_wrong +1
+                print("That is incorrect. Your score is now,", score)
+                print("You have gotten", questions_wrong, "Question(s) wrong.")
+                print("The answer was", op_list[op2])
+            
+            next_question = input("Press anything to go to the next question, or press 'quit' to quit")
+            if next_question == 'quit' or next_question == 'Quit':
+                print("Thanks for playing!")
+                os._exit(0)
+            else:
+                continue
 
 
 
