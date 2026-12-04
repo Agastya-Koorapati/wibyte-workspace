@@ -15,6 +15,8 @@ time.sleep(.2)
 print("anyway, enjoy!")
 print("           - Agastya Koorapati")
 time.sleep(.2)
+print()
+print()
 input(">>> (press enter)")
 print('\033[H\033[J')
 
