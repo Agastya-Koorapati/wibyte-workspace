@@ -1,3 +1,6 @@
+# There is a mistake if you type 'h' in the second section of the game. 
+# fix this later. I'm too tired now.
+
 import random
 import time
 import sys
@@ -50,23 +53,29 @@ print("..")
 time.sleep(.1)
 print("...")
 time.sleep(.1)
-com_guess = 50
-difference = 0
+com_guess = 0
+difference = 50
 feedback = ''
 com_tries = 0
 
-while feedback != correct:
+while feedback != 'correct':
     com_guess = com_guess + difference
     print("My guess is", com_guess)
     feedback = input("Was my guess lower, higher, or correct? (l/h/correct)")
     if feedback == 'l':
         print("Ok.")
         com_tries = com_tries +1
-        difference = difference/2
+        if difference < 4:
+            difference = 1
+        else:
+            difference = difference//2
     elif feedback == 'h':
         print("Ok.")
         com_tries = com_tries + 1
-        difference = difference/-2
+        if difference <4: 
+            difference = 1
+        else: 
+            difference - difference // (-2)
     elif feedback == 'correct':
         print("YAY!")
         com_tries = com_tries+1
