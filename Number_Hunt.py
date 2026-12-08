@@ -1,5 +1,7 @@
 import random
 import time
+import sys
+
 
 COM_NUM = random.randint(1,100)
 input("Let's play a number game!")
@@ -12,8 +14,72 @@ time.sleep(.1)
 print('...')
 time.sleep(.2)
 input("I have thought of a number!")
-print("Now your turn.")
-print("Think of a number, and then press enter when you have thought of it.")
-input("Don't tell me what it is!")
-print("Great!")
-print("You can go first.")
+time.sleep(.2)
+print("Now you try to guess my number.")
+player_guess = 0
+player_tries = 0
+seconds_time = 0
+while player_guess != COM_NUM:
+    player_guess = int(input("Guess my number, then press enter."))
+    if player_guess > COM_NUM: 
+        print("That's too high.")
+        player_tries = player_tries+1
+    elif player_guess < COM_NUM:
+        print("That's too low.")
+        player_tries = player_tries + 1
+    elif player_guess == COM_NUM:
+        print("That's right!")
+        player_tries = player_tries +1
+        print("You took", player_tries,"tries")
+        print("My number was", COM_NUM)
+        break
+
+print("You win!")
+time.sleep(.2)
+print("Now it's my turn. ")
+
+print("You guess a number, then press enter when you're ready.")
+input("don't tell me the number!")
+
+print("Let's see if I can guess your numbers in less tries than it took you to guess mine.")
+print("When I tell you my guess, tell me if it is lower or higher (l/h) than your number")
+print("I guess...")
+print(".")
+time.sleep(.1)
+print("..")
+time.sleep(.1)
+print("...")
+time.sleep(.1)
+com_guess = 50
+difference = 0
+feedback = ''
+com_tries = 0
+
+while feedback != correct:
+    com_guess = com_guess + difference
+    print("My guess is", com_guess)
+    feedback = input("Was my guess lower, higher, or correct? (l/h/correct)")
+    if feedback == 'l':
+        print("Ok.")
+        com_tries = com_tries +1
+        difference = difference/2
+    elif feedback == 'h':
+        print("Ok.")
+        com_tries = com_tries + 1
+        difference = difference/-2
+    elif feedback == 'correct':
+        print("YAY!")
+        com_tries = com_tries+1
+        print("It took me", com_tries, "tries to guess that your number was", com_guess)
+        if com_tries == player_tries:
+            print("We tied! We both took the same number of tries to guess each others numbers.")
+        elif com_tries < player_tries:
+            print("Your score was", player_tries)
+            print("My score was", com_tries)
+            print("That means I took less tries to guess! YAY!")
+        elif com_tries > player_tries:
+            print("Your score was", player_tries)
+            print("My score was", com_tries)
+            print("That means You took less tries. You win!")
+        break
+
