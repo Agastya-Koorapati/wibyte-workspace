@@ -1,6 +1,6 @@
 # There is a mistake if you type 'h' in the second section of the game. 
 # fix this later. I'm too tired now.
-#I think it is a difference with the starting number in the 'difference' variable being '50'. i dunno though.
+#I think it is a difference with the starting number in the 'difference' variable being '50'. 
 
 import random
 import time
