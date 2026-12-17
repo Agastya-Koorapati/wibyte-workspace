@@ -1,7 +1,3 @@
-# There is a mistake if you type 'h' in the second section of the game. 
-# fix this later. I'm too tired now.
-#I think it is a difference with the starting number in the 'difference' variable being '50'. 
-
 import random
 import time
 import sys
@@ -39,8 +35,9 @@ while player_guess != COM_NUM:
     else: 
         print("please enter an integer, 0-100")
 
-#COM_NUM,  player_guess, player_tries
-# player_num, com_guess, com_tries, difference, feedback
+#variables:
+# player guess:   COM_NUM,  player_guess, player_tries
+# computer guess: player_num, com_guess, com_tries, difference, feedback
 
 print("You win!")
 time.sleep(.2)
@@ -96,4 +93,3 @@ while feedback != 'correct':
             print("My score was", com_tries)
             print("That means You took less tries. You win!")
         break
-
