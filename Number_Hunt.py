@@ -24,7 +24,7 @@ player_guess = 0
 player_tries = 0
 seconds_time = 0
 while player_guess != COM_NUM:
-    player_guess = int(input("Guess my number, then press enter."))
+    player_guess = int(input("Guess my number, then press enter.")) 
     if player_guess > COM_NUM: 
         print("That's too high.")
         player_tries = player_tries+1
@@ -37,6 +37,8 @@ while player_guess != COM_NUM:
         print("You took", player_tries,"tries")
         print("My number was", COM_NUM)
         break
+    else: 
+        print("please enter an integer, 0-100")
 
 print("You win!")
 time.sleep(.2)
