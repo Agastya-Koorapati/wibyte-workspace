@@ -1,8 +1,78 @@
 import sys
 import time
-import 
+import colorama
+from colorama import Fore, Back, Style, init
+
+
+# Variables:
+#     smart : start the game. not really used for anythign else.
+#     Q1_ans : player's ans to Q1 
+
+
+init(autoreset=False)
 
 input('** You are in ELA class **')
 input("** Everyone is working on homework silently, but you have a question that you can't figure out**")
 input("** While everyone works, you get up and walk towards the teacher's desk **")
-input("** But as you approach the desk, the teacher's pet blocks your path.")
+input("** But as you approach the desk, the teacher's pet blocks your path. **")
+input("** He says:")
+print(Fore.GREEN + "You want to see the teacher?")
+print( "Well only smart people can see the teacher. ")
+print('Are you smart? (yes/no)')
+smart = input(Fore.WHITE + ">>>")
+if smart.upper() == 'YES' or smart.upper() == 'YES.':
+    print(Fore. GREEN + "Well let's find out.")
+elif smart.upper() == 'NO' or smart.upper() == 'NO.':
+    print(Fore.GREEN + "Well too bad too sad.")
+    print( "If you're not smart, you're not worthy to see the teacher. Buh-bye!")
+    sys.exit()
+else:
+    print(Fore.GREEN + "What did you just say? I couldn't understand that. You're clearly not smart enough to see the teacher.")
+    sys.exit()
+
+print()
+print(Fore.GREEN + "If you can anser my questions, then you can see the teacher.")
+print("Are you ready? I don't care. Here's your first question:")
+print("Since this is an English class, I'll give you some English questions.")
+print()
+print("What are action words called?")
+Q1_ans = input(Fore.WHITE + "Q1 >>>")
+if Q1_ans.upper() == 'VERBS':
+    print(Fore.GREEN + "That's correct...")
+    print("You are officially smarter than a 3rd grader. Congrats.")
+    print("Of course, I learnt this in kindergarten... but whatever.")
+    print("Not everyone can be as smart as me.")
+    print("Anyway, this was just a warmup.")
+elif Q1_ans.upper() == 'VERB':
+    print(Fore.GREEN + "Hmmm... you didn't make it plural... but I'll let it slide this time.")
+    print("You are officially smarter than a 3rd grader. Congrats.")
+    print("Of course, I learnt this in kindergarten... but whatever.")
+    print("Not everyone can be as smart as me.")
+    print("Anyway, this was just a warmup.")
+elif Q1.ans.upper() == 'VERBS.':
+    print(Fore.GREEN + "That's correct...")
+    print("And you used proper punctuation. Good.")
+    print("Congratulations, you are smarter than a 3rd grader.")
+    print("Of course, I learnt this in kindergarten.")
+    print("But whatever. Not everyone can be as smart as me.")
+    print("Anyway, this was just a warmup.")
+elif Q1.ans.upper() == 'VERB.':
+    print(Fore. GREEN + "Congratulations. You are smarter than a 3rd grader.")
+    print("You even used proper puntuation...")
+    print("But make it plural next time!")
+    print("I knew this when I was in kindergarten... But, not everyone can be as smart as me. It's OK.")
+    print("Anyway, this was just a warmup.")
+else:
+    print("What?")
+    print("That's incorect. How did you get this wrong?")
+    print("This was barely a 3rd grade question!")
+    print("Your chances of seeing the teacher are getting lower and lower...")
+    print("Anyway, this was just a warmup... let's move on.")
+
+print()
+print()
+print("Let's move on to the second question.")
+
+# First save;
+#  completed introduction and first question.
+# I'm tired. I'm stopping here. 
