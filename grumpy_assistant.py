@@ -49,14 +49,14 @@ elif Q1_ans.upper() == 'VERB':
     print("Of course, I learnt this in kindergarten... but whatever.")
     print("Not everyone can be as smart as me.")
     print("Anyway, this was just a warmup.")
-elif Q1.ans.upper() == 'VERBS.':
+elif Q1_ans.upper() == 'VERBS.':
     print(Fore.GREEN + "That's correct...")
     print("And you used proper punctuation. Good.")
     print("Congratulations, you are smarter than a 3rd grader.")
     print("Of course, I learnt this in kindergarten.")
     print("But whatever. Not everyone can be as smart as me.")
     print("Anyway, this was just a warmup.")
-elif Q1.ans.upper() == 'VERB.':
+elif Q1_ans.upper() == 'VERB.':
     print(Fore. GREEN + "Congratulations. You are smarter than a 3rd grader.")
     print("You even used proper puntuation...")
     print("But make it plural next time!")
@@ -72,6 +72,7 @@ else:
 print()
 print()
 print("Let's move on to the second question.")
+print("Warmup's over. now actual questions.")
 
 # First save;
 #  completed introduction and first question.
