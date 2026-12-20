@@ -73,6 +73,12 @@ print()
 print()
 print("Let's move on to the second question.")
 print("Warmup's over. now actual questions.")
+Q2_ans = input("Capitalize this sentence properly: 'during the holidays, sarayu and i are going to india.")
+if Q2_ans.upper() == 'DURING THE HOLDAYS, SARAYU AND I ARE GOING TO INDIA.':
+    print("You can't even type the sentence properly!")
+    print("You lose the question immediately.")
+else: 
+    if Q2_ans.
 
 # First save;
 #  completed introduction and first question.
