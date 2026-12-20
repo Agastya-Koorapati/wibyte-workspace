@@ -3,13 +3,8 @@ import time
 import colorama
 from colorama import Fore, Back, Style, init
 
-
-# Variables:
-#     smart : start the game. not really used for anythign else.
-#     Q1_ans : player's ans to Q1 
-
-
 init(autoreset=False)
+correct = 0
 
 input('** You are in ELA class **')
 input("** Everyone is working on homework silently, but you have a question that you can't figure out**")
@@ -43,12 +38,14 @@ if Q1_ans.upper() == 'VERBS':
     print("Of course, I learnt this in kindergarten... but whatever.")
     print("Not everyone can be as smart as me.")
     print("Anyway, this was just a warmup.")
+    correct = 1
 elif Q1_ans.upper() == 'VERB':
     print(Fore.GREEN + "Hmmm... you didn't make it plural... but I'll let it slide this time.")
     print("You are officially smarter than a 3rd grader. Congrats.")
     print("Of course, I learnt this in kindergarten... but whatever.")
     print("Not everyone can be as smart as me.")
     print("Anyway, this was just a warmup.")
+    correct = 1
 elif Q1_ans.upper() == 'VERBS.':
     print(Fore.GREEN + "That's correct...")
     print("And you used proper punctuation. Good.")
@@ -56,12 +53,14 @@ elif Q1_ans.upper() == 'VERBS.':
     print("Of course, I learnt this in kindergarten.")
     print("But whatever. Not everyone can be as smart as me.")
     print("Anyway, this was just a warmup.")
+    correct =1
 elif Q1_ans.upper() == 'VERB.':
     print(Fore. GREEN + "Congratulations. You are smarter than a 3rd grader.")
     print("You even used proper puntuation...")
     print("But make it plural next time!")
     print("I knew this when I was in kindergarten... But, not everyone can be as smart as me. It's OK.")
     print("Anyway, this was just a warmup.")
+    correct =1
 else:
     print("What?")
     print("That's incorect. How did you get this wrong?")
@@ -79,7 +78,19 @@ if Q2_ans.upper() == 'DURING THE HOLDAYS, SARAYU AND I ARE GOING TO INDIA.':
     print("You lose the question immediately.")
 else: 
     if Q2_ans == 'During the holidays, Sarayu and I are going to India.':
+        print("That is correct...")
+        print("But I'll definitly get you with the next question!!")
+        correct = correct+1
+    else: 
+        print("No! Don't you even know that the correct answer is:")
+        print("'During the holidays, Sarayu and I are going to India.'")
+    if Q2_ans.istitle():
+        print()
+    else: 
+        print("You didn't even capitalize the first word of the sentence!")
 
+print("Ok let's move on to the next question.")
+print()
 
 # First save;
 #  completed introduction and first question.
