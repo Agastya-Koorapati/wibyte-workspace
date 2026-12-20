@@ -78,7 +78,8 @@ if Q2_ans.upper() == 'DURING THE HOLDAYS, SARAYU AND I ARE GOING TO INDIA.':
     print("You can't even type the sentence properly!")
     print("You lose the question immediately.")
 else: 
-    if Q2_ans.
+    if Q2_ans == 'During the holidays, Sarayu and I are going to India.':
+
 
 # First save;
 #  completed introduction and first question.
