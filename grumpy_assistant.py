@@ -91,7 +91,3 @@ else:
 
 print("Ok let's move on to the next question.")
 print()
-
-# First save;
-#  completed introduction and first question.
-# I'm tired. I'm stopping here. 
