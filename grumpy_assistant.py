@@ -114,10 +114,58 @@ if len(Q3_words)%2 == 0:
 elif len(Q3_words)%2 != 0:
     Q3_mid = len(Q3_words)//2
     Q3_mid_word = Q3_words[Q3_mid]
-    if Q3_mid_words == 'wise':
+    if Q3_mid_word == 'wise':
         print("Fine, you got this one right.")
         print("Good job, I guess.")
         correct = correct + 1
     else:
         print("That's incorrect!")
-        print("The word in the middle of your sentence was")
+        print("The word in the middle of your sentence was", Q3_mid_word)
+        print("Can't you count?")
+    
+print("Ok, you got", correct, "answers correct.")
+if correct == 0:
+    print("How do you miss every single question?")
+    print("There's no way you're seeing the teacher. Go back to your seat!")
+    sys.exit()
+elif correct == 1:
+    print("There's no way you can see the teacher with just one point! Go back to your seat.")
+    sys.exit()
+elif correct == 2:
+    print("Hmm... you got a question wrong... but fine, I'll let you see the teacher.")
+else:
+    print("You got all the questions right. I'm surprised. You're not as stupid as you look.")
+    print("I'll let you see the teacher.")
+
+print("You have 4 options.")
+while True:
+    print("You can either see the teacher in A) the morning before school, B) Lunchtime, C) during your class period, or D) after school.")
+    timing = input("When do you want to see her? (A/B/C/D)")
+    if timing == 'A':
+        if correct == 2:
+            print("No, you only got two points! ")
+            print("The teacher doesn't want to see your face first thing in the morning. Pick a different time.")    
+        else:
+            print("Ok. I'll tell the teacher. Now you go back to your seat!")
+            sys.exit()
+    
+    elif timing == 'B':
+        if correct == 2:
+            print("The teacher doesn't want to see your face while she's eating lunch! Pick a different time.")
+        else:
+            print("Ok. I'll tell the teacher. Now you go back to your seat!")
+            sys.exit()
+    
+    elif timing == 'C':
+        print("Ok. Come back tommorow during class. I'll go tell the teacher.")
+        print("Now you go work! Go back to your seat!")
+        sys.exit()
+    
+    elif timing == 'D':
+        if correct == 2:
+            print("The teacher doesn't want to see your face after school!")
+            print("Don't waste her time.")
+            print("Pick a different time.")
+        else:
+            print("Ok, I'll go tell the teacher. Now go back to your seat!")
+            sys.exit()
