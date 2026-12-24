@@ -68,7 +68,7 @@ else:
     print("Your chances of seeing the teacher are getting lower and lower...")
     print("Anyway, this was just a warmup... let's move on.")
 
-print()
+print('You got', correct, 'answers correct.')
 print()
 print("Let's move on to the second question.")
 print("Warmup's over. now actual questions.")
@@ -76,6 +76,7 @@ Q2_ans = input("Capitalize this sentence properly: 'during the holidays, sarayu 
 if Q2_ans.upper() == 'DURING THE HOLDAYS, SARAYU AND I ARE GOING TO INDIA.':
     print("You can't even type the sentence properly!")
     print("You lose the question immediately.")
+    correct = correct
 else: 
     if Q2_ans == 'During the holidays, Sarayu and I are going to India.':
         print("That is correct...")
@@ -84,10 +85,39 @@ else:
     else: 
         print("No! Don't you even know that the correct answer is:")
         print("'During the holidays, Sarayu and I are going to India.'")
+        correct = correct
     if Q2_ans.istitle():
         print()
     else: 
         print("You didn't even capitalize the first word of the sentence!")
+        correct = correct
+print("You have", correct, 'questions correct so far.')
+if correct == 1:
+    print("It's not looking that good for you....")
+elif correct == 0:
+    print("There's no way you're going to meet the teacher at this rate. But fine, let's move on anyway.")
+else:
+    print("I'm surprised that you got all of them correct so far. Maybe you're not actually as stupid as you look.")
 
 print("Ok let's move on to the next question.")
 print()
+print("This is the last question.")
+print("Give me a sentence that has the word 'wise' exactly in the middle.")
+Q3 = input(">>")
+
+
+Q3_words = Q3.split()
+if len(Q3_words)%2 == 0:
+    print("That sentence has an even number of words!")
+    print("Maybe you really are as stupid as you look.")
+    correct = correct
+elif len(Q3_words)%2 != 0:
+    Q3_mid = len(Q3_words)//2
+    Q3_mid_word = Q3_words[Q3_mid]
+    if Q3_mid_words == 'wise':
+        print("Fine, you got this one right.")
+        print("Good job, I guess.")
+        correct = correct + 1
+    else:
+        print("That's incorrect!")
+        print("The word in the middle of your sentence was")
